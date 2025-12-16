@@ -1,0 +1,219 @@
+/* 
+*Paleta de colores
+*Fuente personalizada: Títulos y texto
+*Estilizar imagen
+*uso de distintas unidades de medida
+*Personalización */
+
+/* .color1 {color: #00233c;}
+.color2 {color: #193f6b;}
+.color3 {color: #5662a6;}
+.color4 {color: #a98aea;}
+.color5 {color: #ffb7ff;} */
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+}
+
+:root{
+--color-de-acento: #28aab5;
+--color-de-fondo: white;
+--color-de-texto: black;
+--color-de-titulos: #5A9CB5;
+--fuente-de-h1: "Jacquard 24", system-ui;
+--fuente-parrafos:  "Texturina", serif;
+--fuente-de-h2: "Lexend Peta", sans-serif;
+
+
+}
+
+nav ul{
+    list-style: none;
+    padding: 1rem;
+    display: flex;
+    background-color: #202020;
+    justify-content: space-around;
+    padding: 1rem;
+}
+
+/* Selectores de descendencia */
+nav ul li{
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+    cursor: pointer;
+}
+/* Pseudoclase */
+ul li:hover{
+    background-color: rgb(141, 28, 255);
+    
+}
+ul li a{
+    color: white;
+}
+
+body{
+    background-color: #000000;
+}
+
+h1{
+    font-family: var(--fuente-de-h1);
+    color: #ffffff;
+    font-size:100px;
+    text-align: center;
+    background-image: url(https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExajdpZXl0ZXJmb3ZoZzFocDkydWd3cXRkcjdicndxZHcwOXMwMmIwdSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/7WNs8VNXC9IEE/giphy.gif) ;
+}
+
+#principal{
+
+    display: flex;
+    flex-direction: row;
+
+
+}
+
+.card-large{
+ 
+  margin: 0px;
+  
+  padding: 40px;
+
+   
+  
+}
+
+.card-without-border{
+ display: flex;
+  flex-direction: column; /* organiza elementos en columna */
+  align-items: center;    /* centra horizontalmente */
+  
+    
+}
+/* Elimina los puntos de la lista no ordenada */
+ul{
+    list-style-type: none; /* quita los círculos */
+  padding: 0;            /* elimina el espacio extra a la izquierda */
+  margin: 0;    
+}
+
+
+.card{
+
+    
+  background-color: #14001e;
+  margin: 20px;
+  border: 2px solid aqua;
+  padding: 15px;
+  display: flex;
+  flex-direction: column; /* organiza elementos en columna */
+  align-items: center;    /* centra horizontalmente */
+  border-radius: 10px;
+
+
+}
+
+.card-title {
+  font-family: var(--fuente-de-h2);
+  font-size: 1.5rem;
+  color: rgb(0, 221, 255);
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.card-text {
+    font-family: var(--fuente-parrafos);
+  font-size: 1rem;
+  color: #f0f0f0;
+  text-align: center;
+  margin-bottom: 10px;
+  max-width: 80%;
+}
+
+.card-img {
+  max-width: 80%;
+  height: auto;
+  margin-bottom: 10px;
+  border-radius: 8px;
+}
+
+.u-list{
+ font-family: var(--fuente-parrafos);
+  font-size: 1rem;
+  color: #f0f0f0;
+  text-align: center;
+  margin-bottom: 10px;
+
+}
+
+
+
+
+.asci{
+    
+    
+   
+    color: #ff60ec;
+   
+}
+
+@media (max-width: 768px) {
+
+    nav ul {
+    flex-direction: column;
+    align-items: center;
+    
+  }
+  .card{
+    width: 90%;          /* ocupa casi todo el ancho */
+    margin: 10px auto;   /* centra y reduce márgenes */
+    padding: 10px; 
+  }
+.card-img {
+   max-width: 85%;      /* controla el ancho dentro del borde */
+    height: auto;        /* mantiene proporción */
+    margin-bottom: 10px;
+    border-radius: 8px;
+    display: block;      /* asegura que se centre con margin auto */
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.card-text{
+   font-size: 0.95rem;  /* texto más pequeño en móviles */
+    max-width: 95%;      /* ocupa más ancho pero sigue centrado */
+    text-align: center;
+
+}
+
+  h1 {
+    font-size: 3rem;
+    text-align: center;
+    padding: 30px 15px;
+  }
+
+  .card-title{
+    font-size: 1rem;
+  }
+  #principal {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .card-without-border{
+
+    flex-direction: column;
+    align-items: center;
+  }
+
+  
+
+  .asci{
+    font-size: 8px;
+  }
+}
+
+
+

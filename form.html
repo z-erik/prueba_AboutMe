@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>¡Contactanos!</title>
+  
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Creepster&display=swap" rel="stylesheet">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Mono:wght@100..900&display=swap" rel="stylesheet">
+
+
+    
+    <link rel="stylesheet" href="css/form.css">
+
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <ul>
+                <li>Memes</li>
+                <li>Comida</li>
+                <li>Estados</li>
+                <li>Series</li>
+                <li><a href="aboutMe.html">Acerca de mi</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <main>
+
+        <section>
+        <h1> Para recibir colaboracion, llena este formulario</h1>
+        <form action= "https://formsubmit.co/erikp2913@gmail.com" method="POST" > <!-- El valor del atributo action es la url a donde mandaremos la info -->
+
+        <fieldset>  <!-- Permite agrupar campos de informacion -->
+        <legend> Info basica</legend>
+
+        <label for="nombre">
+        Nombre: <input name="nombre "id ="nombre" type="text" placeholder="Blanca" required>
+        </label>
+        
+        <label for="apellidos">
+            Apellidos: <input name="apellidos" id="apellidos" type="text" placeholder="Perez" required>
+        </label>
+
+        <label for="correo">
+            Apellidos: <input name="correo" id="correo" type="email" placeholder="example@gmail.com" required>
+        </label>
+
+        <label for ="telefono">
+           Telefono <input name = "telefono "type="text" placeholder="4436263627" id="telefono">
+        </label>
+
+
+        </fieldset>
+
+        <fieldset>
+<legend>Datos de colaboracion</legend>
+<span> Si deseas colaborar, tienes que probar que eres un verdadero fan de La Rosa de Guadalupe </span><br>
+
+<label for="capitulo">
+    Numero de capitulo favorito: <input name = "capitulo" type="number" id="capitulo" min="1" max="2279">
+</label>
+
+<label for="fecha">
+    Fecha de colaboracion: <input name = "fecha" type="date" id="fecha">
+</label>
+
+<span> Lugar de colaboracion:</span>
+
+<label for="casino">
+    <input type="radio" name="lugar-de-colaboracion">Casino "La imperial"
+</label>
+
+<label for="parque">
+    <input id="parque" type="radio" name="lugar-de-colaboracion">Parque "La Mexicana"
+</label>
+
+<label for="zocalo">
+    <input id="zocalo" type="radio" name="lugar-de-colaboracion">Zocalo
+</label>
+
+        </fieldset>
+
+        <label for="verificacion">
+
+            <input id="verificacion"  type="checkbox" required> Acepto terminos y condiciones
+        </label>
+
+        <!-- Boton con input del tipo submit -->
+        <!-- <input type="submit"> -->
+            <button>Enviar 🌹</button> 
+
+        </form>
+        </section>
+    </main>
+
+
+</body>
+
+</html>
